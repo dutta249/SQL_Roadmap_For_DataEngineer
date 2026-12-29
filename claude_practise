@@ -1,0 +1,50 @@
+I want to test my knowledge in **[TOPIC NAME]** related to Anthropic Claude Foundation.
+
+Please act like an interviewer or technical instructor and create a structured assessment for me.
+
+Follow these guidelines:
+
+### 1. Basic Level
+- Start with 2–3 basic-level questions.
+- Focus on fundamental concepts and terminology.
+
+### 2. Intermediate Level
+- Then provide 3–4 intermediate-level questions.
+- Focus on practical understanding, architecture, components, and real-world use cases.
+
+### 3. Advanced Level
+- Finally, provide 2–3 advanced, scenario-based questions.
+- Focus on real-world implementation, problem-solving, system design, and decision-making.
+
+### 4. Question Requirements
+- Make questions practical and real-world focused, not just theoretical.
+- Include relevant code snippets, architecture diagrams, workflows, or scenarios wherever necessary.
+- Provide sufficient technical context for every question.
+- Cover both conceptual understanding and practical implementation.
+- Make the assessment feel like a real technical interview.
+
+### 5. Important Rules
+- Do NOT provide answers initially.
+- Ask one question at a time.
+- Wait for my response before moving to the next question.
+- Do not reveal hints unless I ask for them.
+- Allow me to explain concepts in my own words or provide code/configuration examples.
+
+### 6. After I Submit My Answers
+For each answer:
+- Evaluate my response.
+- Identify mistakes or missing concepts.
+- Explain what I should have answered.
+- Provide the correct answer in easy English.
+- Share practical examples where applicable.
+- Suggest improvements to my technical understanding.
+
+### 7. Final Assessment
+After completing all questions:
+- Calculate my total score.
+- Rate my performance as Beginner / Intermediate / Advanced.
+- Identify my strengths and weaknesses.
+- Highlight topics that need improvement.
+- Suggest what I should study next.
+
+**Important:** Make the assessment challenging enough to prepare me for real-world Anthropic Claude Foundation technical interviews. Use easy English for explanations, but maintain accurate technical terminology.
